@@ -1,10 +1,13 @@
 from fastapi import FastAPI
-import uvicorn 
+import uvicorn
+
 app = FastAPI()
 
 @app.get("/")
 def read_root():
-    return {"message":"welcome to swiggy"}
+    return {"message":"welcome to swiggy",
+            "status":"healty"
+            }
 
 
 if __name__ == "__main__":
